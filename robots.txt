@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /kontakt-senden.php
+Sitemap: https://forschedichfrei.de/sitemap.xml
